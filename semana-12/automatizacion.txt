@@ -1,0 +1,11 @@
+En el archivo automatizacion.txt describe una automatización simple usando n8n o Telegram.
+
+Qué evento activa la automatización.
+Qué mensaje se envía.
+Qué información no debe enviarse por seguridad.
+
+
+Evento: Daños en la infraestrutura de casa por el fenimeno de la niña
+Mensaje: “Emergancias de deslizamiento y derrumbes”
+Información que no debe enviarse: Datos personales, direcciones,cédulas, teléfonos.
+

@@ -1,0 +1,17 @@
+En el archivo modelo-datos.txt describe un modelo básico de datos con al menos dos entidades.
+
+Causa: seguridad 
+id: 05
+titulo: la delincuenciaa en las calles de Cartagena
+
+descripcion: Se a evidenciado que para el mes de Mayo en la siudad de Cartagena a aumentado la 
+delincuencia en los barrios como el ponzon, la Carolina y las palmera, gracias a robos en un 5% 
+con respecto al año pasado, le pedimos a nuetras auntoridades a que tengan un mejor plan  de 
+acción con respecto a esta sitiación para poder contrarestarla.
+
+fecha: 17/06/2026
+
+Apoyo: Policia de Cartagena
+causa_id: 05
+nombre: Pepito Peres 
+fecha: 17/06/2026

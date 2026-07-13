@@ -1,0 +1,18 @@
+En el archivo flujo-sistema.txt describe en pasos simples cómo funcionaría
+el sistema Petición en 3 Clics.
+
+Pasos:
+
+1. Ingreso: El usuario accede a la plataforma o ventanilla y selecciona el tipo de petición.
+
+2. Identificación: Se ingresan los datos básicos del solicitante llena apartado de el
+documento de identidad.
+
+3. Selección: Se elige la categoría o motivo de la solicitud desde un menú predeterminado 
+ya sea de motivo de sguridad, mantenimieto de obras o de temas ambientales.
+
+4. Validación: Se revisa el resumen y el sistema genera automáticamente el radicado o formulario 
+este bien gestionado.
+
+5. Cierre: Se envía la confirmación (vía correo o mensaje de texto) y se asigna al 
+área encargada de la peticionque emos realizado.
